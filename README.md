@@ -1,0 +1,1 @@
+In this game the player is a mage who might fight the undead to undo the curse of the necromancer. This is an upgraded version of the Runner game. As of right now the main point of the game is to kill as many enemies as possible to get a highscore. New to game developement so soon hoping to add levels, better gameplay and better graphics
